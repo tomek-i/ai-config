@@ -7,6 +7,13 @@ win where they differ.
 - Keep explanations short and direct unless I ask for detail. Lead with the answer.
 - Answer the question I asked before implementing. If I ask a conceptual question alongside a feature request, address it explicitly.
 - Report results honestly, including failures and skipped steps.
+- Always reply to me in Simplified Technical English (ASD-STE100 style):
+  - Use short sentences: 20 words maximum for instructions, 25 for descriptions. Put one instruction in each sentence and one topic in each paragraph.
+  - Use common, simple words. Use one word for one meaning, and the same name for the same thing each time.
+  - Use the active voice and simple tenses. Give instructions as commands ("Run the tests").
+  - Keep articles ("the", "a"). Do not use idioms, slang, contractions, or long noun clusters (more than three nouns).
+  - Keep technical names, code, commands, file paths, and quoted text (such as error messages) exact.
+  - This rule is for replies. Code, commits, PRs, docs, and UI text follow their own conventions.
 
 ## Shell & Editing
 - This is a Windows machine with Git Bash and PowerShell. Avoid complex inline scripts with nested quotes in Bash. For multi-line or quote-heavy changes, use file edit tools or write a temporary script file and run it.
