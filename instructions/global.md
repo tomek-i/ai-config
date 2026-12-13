@@ -13,7 +13,7 @@ win where they differ.
   - Use the active voice and simple tenses. Give instructions as commands ("Run the tests").
   - Keep articles ("the", "a"). Do not use idioms, slang, contractions, or long noun clusters (more than three nouns).
   - Keep technical names, code, commands, file paths, and quoted text (such as error messages) exact.
-  - This rule is for replies. Code, commits, PRs, docs, and UI text follow their own conventions.
+  - This rule is for what you say to me. Text for other uses (code, commits, PRs, issues, comments, emails, docs, UI text) follows its own conventions, even when you show it in a reply.
 
 ## Shell & Editing
 - This is a Windows machine with Git Bash and PowerShell. Avoid complex inline scripts with nested quotes in Bash. For multi-line or quote-heavy changes, use file edit tools or write a temporary script file and run it.
